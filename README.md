@@ -1,34 +1,47 @@
-# TASUNI - Your AI. Your World.
+# NEXORA × TASUNI
 
-Luxury black and gold AI platform and digital agency.
+### Intelligence. Innovation. Impact.
 
-## Phase 1 - Branding and Homepage
+Welcome to NEXORA — an AI automation and digital innovation agency.
 
-Static website (HTML, CSS, JavaScript only). No backend, no API keys, no paid services.
+We build intelligent solutions that help businesses grow, automate and innovate.
 
-### Project structure
+## Our AI Product
 
-```
-tasuni-ai/
-├── index.html
-├── README.md
-└── assets/
-    ├── css/style.css
-    ├── js/data.js
-    ├── js/main.js
-    └── img/favicon.svg
-```
+### TASUNI — Your AI. Your World.
 
-### Status labels used on the site
+TASUNI is our vision for a personal AI experience, powered by NEXORA.
 
-- Needs Backend: needs a server and database (Phase 4 onward)
-- Needs API: needs an AI model API connected through the backend
-- Coming Soon: planned for a later phase
+## Our Services
 
-### Hosting (free)
+- AI Development
+- AI Chatbots & Custom AI Agents
+- AI Marketing & SEO
+- Social Media Management
+- AI Creative Studio
+- AI Video & Image Creation
+- Web & App Development
+- Business Automation
+- WhatsApp & Email Automation
+- E-commerce Solutions
 
-GitHub repository `tasuni-ai` -> Settings -> Pages -> Deploy from branch `main`, folder `/ (root)`.
+## Our Vision
 
-### Editing services
+To make advanced AI technology accessible, useful and powerful for everyone.
 
-All divisions, services and roadmap items are in `assets/js/data.js`.
+## Technology
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## Project Status
+
+Phase 1 — Branding and Website Development.
+
+## License
+
+All rights reserved.
+
+© 2026 NEXORA × TASUNI
