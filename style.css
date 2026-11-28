@@ -115,12 +115,6 @@ section p {
   color: #080808;
   border-radius: 4px;
   font-weight: bold;
-  transition: 0.3s;
-}
-
-.btn:hover {
-  background: #f0ce80;
-  transform: translateY(-3px);
 }
 
 .service-grid {
@@ -135,12 +129,6 @@ section p {
   background: var(--card);
   border: 1px solid #292929;
   border-radius: 10px;
-  transition: 0.3s;
-}
-
-.service-grid article:hover {
-  border-color: var(--gold);
-  transform: translateY(-5px);
 }
 
 .service-grid h3 {
